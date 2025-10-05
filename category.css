@@ -1,0 +1,544 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --main-font: "Roboto";
+  --main-color: #003459;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  width: 80%;
+  margin: 25px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #00205b;
+}
+
+.navbar nav a {
+  margin: 0 25px;
+  text-decoration: none;
+  color: var(--main-color);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.navbar i {
+  margin-right: -35px;
+}
+
+.navbar input {
+  width: 29%;
+  padding: 10px 30px;
+  border-radius: 50px;
+  border: none;
+}
+
+.join {
+  background-color: #00205b;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Banner */
+.banner {
+  background: url(img2/back1.jpg);
+  background-size: cover;
+  width: 80%;
+  height: 55vh;
+  margin: 0 auto;
+  margin-block: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background-color: #fdf4e7;
+  border-radius: 20px;
+}
+
+.firstText {
+  width: 45%;
+  margin-right: -70px;
+}
+
+.firstText h1 {
+  margin-block: 60px;
+  font-size: 45px;
+  color: white;
+  font-weight: 1000;
+}
+
+.firstText h2 {
+  margin-top: -70px;
+  font-size: 25px;
+  color: white;
+  font-weight: 700;
+}
+
+.firstText p {
+  margin-top: -3px;
+  width: 75%;
+  font-size: 12px;
+  margin-block: 10px;
+  color: white;
+  font-weight: 400;
+}
+
+.firstButtons button {
+  width: 30%;
+  font-size: 15px;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  margin-top: 20px;
+}
+
+.firstButtons button:nth-child(1) {
+  color: white;
+  background: none;
+  border: white solid 1px;
+  transition: 0.3s ease;
+}
+
+.firstButtons button:nth-child(1):hover {
+  background-color: white;
+  color: var(--main-color);
+  transition: 0.3s;
+}
+
+.firstButtons button:nth-child(2) {
+  margin-left: 10px;
+  color: var(--main-color);
+  background: none;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.firstButtons button:nth-child(2):hover {
+  background-color: #fceed5;
+  border: #003459 solid 1px;
+  color: var(--main-color);
+  transition: 0.3s;
+}
+
+/* Main */
+.main-content {
+  display: flex;
+  width: 80%;
+  margin: 0 auto 80px;
+  gap: 40px;
+}
+
+.filter {
+  width: 20%;
+  background-color: #fff;
+}
+
+.filter h3 {
+  color: #00205b;
+  margin-bottom: 10px;
+}
+
+.filter p {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.price input {
+  width: 60px;
+  padding: 4px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Dogs Grid */
+.dogs {
+  width: 80%;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title h2 {
+  color: #00205b;
+}
+
+.dog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.dog-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.dog-card:hover {
+  transform: translateY(-5px);
+}
+
+.dog-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.dog-card h4 {
+  margin: 10px 15px;
+  color: #00205b;
+}
+
+.dog-card p {
+  margin: 0 15px;
+  color: #555;
+  font-size: 14px;
+}
+
+.dog-card h3 {
+  margin: 10px 15px 15px;
+  color: #00205b;
+}
+
+/* footer */
+.footer {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fceed5;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.footerContainer {
+  width: 75%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footerFirst {
+  margin-top: 40px;
+  width: 100%;
+  background-color: var(--main-color);
+  padding: 20px 30px;
+  border-radius: 15px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerFirst h1 {
+  width: 35%;
+  font-size: 26px;
+}
+.footerInput {
+  width: 60%;
+  background-color: white;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footerInput input {
+  border-radius: 12px;
+  padding: 10px;
+  width: 70%;
+  border: var(--main-color) solid 1px;
+}
+.footerInput button {
+  width: 25%;
+  font-size: 15px;
+  background: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: white;
+  background-color: var(--main-color);
+  transition: 0.3s;
+}
+
+.footerSecond {
+  display: flex;
+  justify-content: space-between;
+  width: 104%;
+  margin-block: 20px;
+}
+
+.footerSecondSections {
+  display: flex;
+  gap: 50px;
+}
+
+.footerSecondSections a {
+  color: black;
+  font-size: 16px;
+}
+
+.footerSecondLogos {
+  display: flex;
+  gap: 50px;
+}
+
+.footerSecondLogos a {
+  color: black;
+  font-size: 25px;
+}
+.footerThird {
+  width: 105%;
+  margin-top: -20px;
+}
+
+.footerThirdContainer {
+  width: 100%;
+  margin-block: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footerThirdContainer p {
+  opacity: 0.6;
+}
+
+.end {
+  display: flex;
+  gap: 30px;
+  opacity: 0.6;
+}
+
+
+/* ---------------------- Responsive for Mobile ---------------------- */
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  /* Show only logo */
+  .logo {
+    order: -1;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .logo img {
+    width: 130px;
+    height: auto;
+  }
+
+  /* Hide all other navbar items */
+  .navbar nav,
+  .navbar i,
+  .navbar input,
+  .join {
+    display: none;
+  }
+
+  /* Banner */
+  .banner {
+    width: 90%;
+    height: 70vh;
+    background-size:cover;
+    padding: 30px 20px;
+    margin-block: 30px;
+    background-position: center;
+    border-radius: 20px;
+  }
+
+  .firstText {
+    margin-top:50px;
+    width: 100%;
+    margin-right: 0;
+    text-align: center;
+  }
+
+  .firstText h1 {
+    font-size: 32px;
+    margin-block: 20px;
+  }
+
+  .firstText h2 {
+    font-size: 20px;
+    margin-top: -10px;
+  }
+
+  .firstText p {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .firstButtons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .firstButtons button {
+    width: 45%;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  /* Main content */
+  .main-content {
+    flex-direction: column;
+    width: 90%;
+    gap: 30px;
+  }
+
+  /* Filter */
+  .filter {
+    width: 100%;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .filter h3 {
+    text-align: center;
+  }
+
+  .price input {
+    width: 40%;
+  }
+
+  /* Dogs Section */
+  .dogs {
+    width: 100%;
+  }
+
+  .title {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .dog-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .dog-card img {
+    height: 150px;
+  }
+
+  .dog-card h4 {
+    font-size: 14px;
+  }
+
+  .dog-card p {
+    font-size: 12px;
+  }
+
+  .dog-card h3 {
+    font-size: 14px;
+  }
+
+  /* Footer */
+  .footer {
+    height: auto;
+    padding: 30px 0;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+  }
+
+  .footerContainer {
+    width: 90%;
+  }
+
+  .footerFirst {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footerFirst h1 {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .footerInput {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .footerInput input {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .footerInput button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .footerSecond {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .footerSecondSections {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .footerSecondLogos {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .footerSecondLogos a {
+    font-size: 22px;
+  }
+
+  .footerThirdContainer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .end {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
